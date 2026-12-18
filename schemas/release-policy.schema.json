@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mr65210/open-human-protocol/schemas/release-policy.schema.json",
+  "title": "OHP release policy",
+  "type": "object",
+  "required": ["triggers", "confirmation", "open_at_release", "licence_after_release"],
+  "properties": {
+    "executor": {"type": "string", "description": "Role or organisation, not contact secrets"},
+    "trustees": {"type": "object", "properties": {"k": {"type": "integer"}, "n": {"type": "integer"}}},
+    "triggers": {"type": "array", "items": {"type": "string"}, "minItems": 2},
+    "confirmation": {"type": "string"},
+    "open_at_release": {"type": "string"},
+    "delayed": {"type": "array", "items": {"type": "object", "properties": {"what": {"type": "string"}, "until": {"type": "string"}}}},
+    "redact_names": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "until": {"type": "string"}}}},
+    "licence_after_release": {"type": "string"},
+    "publish_to": {"type": "array", "items": {"type": "string"}},
+    "languages": {"type": "array", "items": {"type": "string"}},
+    "persona": {"type": "object", "properties": {"run_by": {"type": "string"}, "funded_by": {"type": "string"}}}
+  }
+}

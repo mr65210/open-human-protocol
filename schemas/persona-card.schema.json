@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mr65210/open-human-protocol/schemas/persona-card.schema.json",
+  "title": "OHP persona card (written by the subject)",
+  "type": "object",
+  "required": ["written_by_subject", "updated", "values", "voice", "red_lines"],
+  "properties": {
+    "written_by_subject": {"type": "boolean", "const": true},
+    "updated": {"type": "string", "format": "date"},
+    "self_description": {"type": "string"},
+    "values": {"type": "array", "items": {"type": "string"}},
+    "voice": {
+      "type": "object",
+      "properties": {
+        "languages": {"type": "array", "items": {"type": "string"}},
+        "tone": {"type": "string"},
+        "phrases": {"type": "array", "items": {"type": "string"}},
+        "avoid": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "red_lines": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "message_to_future_runners": {"type": "string"}
+  }
+}

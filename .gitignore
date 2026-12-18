@@ -1,0 +1,10 @@
+# Never commit a real person's vault, keys or unsealed data.
+vault/
+private/
+*.key
+*.age
+*.gpg
+*.pem
+.env
+__pycache__/
+.DS_Store

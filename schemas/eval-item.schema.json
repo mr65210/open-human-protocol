@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mr65210/open-human-protocol/schemas/eval-item.schema.json",
+  "title": "OHP eval item (one line of persona/eval.jsonl)",
+  "type": "object",
+  "required": ["id", "asked", "question", "answer"],
+  "properties": {
+    "id": {"type": "string"},
+    "asked": {"type": "string", "format": "date"},
+    "lang": {"type": "string"},
+    "category": {"enum": ["fact", "opinion", "advice", "relationship", "refusal", "values", "humour", "other"]},
+    "question": {"type": "string"},
+    "answer": {"type": "string", "description": "The subject's own answer, in their words"},
+    "answer_media": {"type": "string", "description": "Path under media/ to a video or audio of the answer"},
+    "must_include": {"type": "array", "items": {"type": "string"}},
+    "must_not": {"type": "array", "items": {"type": "string"}},
+    "held_out": {"type": "boolean", "description": "Never shown to the persona while building it"},
+    "supersedes": {"type": "string", "description": "id of an older answer this one replaces"}
+  }
+}

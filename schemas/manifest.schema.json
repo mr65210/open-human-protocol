@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mr65210/open-human-protocol/schemas/manifest.schema.json",
+  "title": "OHP vault manifest",
+  "type": "object",
+  "required": ["ohp_version", "subject", "files"],
+  "properties": {
+    "ohp_version": {"type": "string"},
+    "subject": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "other_names": {"type": "array", "items": {"type": "string"}},
+        "born": {"type": "string"},
+        "languages": {"type": "array", "items": {"type": "string"}},
+        "record_started": {"type": "string", "format": "date"}
+      }
+    },
+    "generated": {"type": "string", "format": "date-time"},
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["path", "sha256", "bytes"],
+        "properties": {
+          "path": {"type": "string"},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "bytes": {"type": "integer", "minimum": 0}
+        }
+      }
+    }
+  }
+}

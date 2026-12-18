@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mr65210/open-human-protocol/schemas/entry.schema.json",
+  "title": "OHP entry front matter",
+  "type": "object",
+  "required": ["date", "lang"],
+  "properties": {
+    "date": {"type": "string", "format": "date"},
+    "lang": {"type": "string", "description": "BCP 47 tag, e.g. zh-Hant, en"},
+    "title": {"type": "string"},
+    "places": {"type": "array", "items": {"type": "string"}},
+    "people": {"type": "array", "items": {"type": "string"}, "description": "Names as written; used by redaction rules"},
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "source": {"enum": ["handwritten", "typed", "dictated", "blog", "letter", "other"]},
+    "source_scan": {"type": "string", "description": "Path under media/"},
+    "translation_of": {"type": "string", "description": "Path of the original entry"},
+    "translator": {"type": "string", "description": "Person or model name and version"},
+    "sealed_until": {"type": "string", "format": "date"}
+  }
+}
