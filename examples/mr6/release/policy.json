@@ -1,0 +1,20 @@
+{
+  "executor": "Literary executor to be named in his will",
+  "trustees": {"k": 3, "n": 5},
+  "triggers": [
+    "a scheduled post the author keeps pushing back publishes on its own",
+    "missed check-ins for about two months",
+    "Google Inactive Account Manager",
+    "Apple Legacy Contact and GitHub successor",
+    "family or executor"
+  ],
+  "confirmation": "Executor or 3 of 5 trustees confirm the death",
+  "open_at_release": "The complete diary from 1992, every day, in full",
+  "delayed": [],
+  "redact_names": [],
+  "licence_after_release": "To be set by the author before release",
+  "publish_to": ["the full diary website", "Internet Archive", "this repository (pointer)"],
+  "languages": ["zh-Hant", "en (AI translation, original remains the authority)"],
+  "persona": {"run_by": "Mr. 6 Foundation, then any holder of a released copy", "funded_by": "to be decided"},
+  "note": "Draft. Fields marked 'to be' are still being decided by the author."
+}

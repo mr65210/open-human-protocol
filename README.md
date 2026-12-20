@@ -12,7 +12,8 @@ release it on their terms when they die, and keep a conversational persona of
 them running afterwards, with nobody needing to be in control.
 
 This repository holds the **method only**: the specification, file formats,
-schemas, tools and a fictional sample person. A real person's archive (their
+schemas, tools and one real example: the public part of the author's own diary
+(see [examples/mr6](examples/mr6), **a partial diary only**). A real person's archive (their
 "vault") is never committed here.
 
 ## The five layers
@@ -44,20 +45,21 @@ says it is an AI.
 ## Quick start
 
 ```bash
-# Check the sample person's archive is complete and unaltered
-python3 tools/ohp.py verify examples/sample-person
+# Check the example archive is complete and unaltered
+python3 tools/ohp.py verify examples/mr6
 
 # Rebuild its manifest after adding entries
-python3 tools/ohp.py manifest examples/sample-person
+python3 tools/ohp.py manifest examples/mr6
 ```
 
 Python 3.9+, standard library only.
 
 ## Status
 
-Version 0.1 draft. The first reference implementation is being built by the
-protocol's author for his own 30+ year daily diary; that archive stays private
-and sealed and is not part of this repository.
+Version 0.1 draft. The first subject is the protocol's author, Mr. 6, who has
+kept a daily diary since 1992. [examples/mr6](examples/mr6) holds only the
+part he has already made public (excerpts, 2019 onward). The complete diary,
+33+ years, stays sealed in a private vault until after his death.
 
 ## Licence
 
